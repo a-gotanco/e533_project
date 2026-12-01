@@ -1,1 +1,8 @@
 
+/robomimic/
+/robosuite/
+/configs/
+/outputs/
+.DS_Store
+.Rhistory
+/logs/
